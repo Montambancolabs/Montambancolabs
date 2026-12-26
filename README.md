@@ -3,6 +3,8 @@
 100% free-range, server farm-to-table.  
 AI runs the show, pay no attention to the man behind the curtain.
 
+A one-man build with zero commercial value—just an everyday old man who sat down with an inadequate laptop over a holiday weekend and built a real OS. Built with Grok, because I've tried the rest and they're not the best.
+
 ---
 
 ### Monte Horus OS
@@ -30,26 +32,3 @@ Nothing ships below **0 blockers · 0 bugs · 0 deferrals**.
 ---
 
 *Private repos for now. Receipts coming soon.* · [Instagram](https://www.instagram.com/montambanco.labs/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
